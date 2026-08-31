@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>작은용 | 프로필</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-neutral-50 text-neutral-900 antialiased">
+
+<!-- Header / Navigation -->
+<header id="header" class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-neutral-200/70 transition-shadow duration-300">
+  <div class="max-w-6xl mx-auto px-6 flex items-center justify-between h-16">
+    <a href="#home" class="text-2xl font-bold tracking-tight text-neutral-900">작은용</a>
+
+    <nav class="hidden md:flex items-center gap-8 text-base font-medium text-neutral-500">
+      <a href="#home" class="nav-link" data-target="home">홈</a>
+      <a href="#about" class="nav-link" data-target="about">소개</a>
+      <a href="#skills" class="nav-link" data-target="skills">기술 스택</a>
+      <a href="#projects" class="nav-link" data-target="projects">프로젝트</a>
+      <a href="#contact" class="nav-link" data-target="contact">연락처</a>
+    </nav>
+
+    <button id="menu-btn" class="md:hidden text-neutral-700" aria-label="메뉴 열기">
+      <svg id="menu-icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+      <svg id="menu-icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="md:hidden hidden bg-white/95 backdrop-blur border-t border-neutral-200">
+    <nav class="flex flex-col px-6 py-4 gap-4 text-sm font-medium text-neutral-600">
+      <a href="#home" class="nav-link" data-target="home">홈</a>
+      <a href="#about" class="nav-link" data-target="about">소개</a>
+      <a href="#skills" class="nav-link" data-target="skills">기술 스택</a>
+      <a href="#projects" class="nav-link" data-target="projects">프로젝트</a>
+      <a href="#contact" class="nav-link" data-target="contact">연락처</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="hero-gradient min-h-screen flex items-center px-6 pt-16">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+    <div class="fade-in text-center md:text-left">
+      <p class="text-blue-600 font-semibold mb-3 tracking-wide">회사원</p>
+      <h1 class="text-5xl sm:text-7xl font-extrabold text-neutral-900 leading-[1.05] mb-6">작은용</h1>
+      <p class="text-neutral-500 text-lg mb-10 max-w-md mx-auto md:mx-0">안녕하세요.<br>회사원 작은용이에요.</p>
+      <a href="#contact" class="nav-link inline-block bg-blue-600 hover:bg-blue-500 text-white font-semibold px-8 py-3 rounded-full transition-colors soft-shadow-blue">
+        연락하기
+      </a>
+    </div>
+    <div class="fade-in flex justify-center">
+      <div class="hero-card w-64 h-64 sm:w-80 sm:h-80 rounded-[2.5rem] flex items-center justify-center">
+        <span class="text-8xl sm:text-9xl font-extrabold text-blue-600">작</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-28 px-6 bg-white">
+  <div class="max-w-3xl mx-auto text-center fade-in">
+    <h2 class="text-3xl font-bold text-neutral-900 mb-6">소개</h2>
+    <p class="text-neutral-500 text-lg leading-relaxed">
+      안녕하세요. 회사원 작은용이에요.<br>
+      꾸준히 배우고 성장하는 것을 좋아합니다.
+    </p>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="py-28 px-6 bg-neutral-50">
+  <div class="max-w-4xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-neutral-900 text-center mb-12">기술 스택</h2>
+    <div class="flex flex-wrap justify-center gap-4">
+      <span class="skill-badge">ASP</span>
+      <span class="skill-badge">JSP</span>
+      <span class="skill-badge">PHP</span>
+      <span class="skill-badge">JavaScript</span>
+      <span class="skill-badge">.NET</span>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-28 px-6 bg-white">
+  <div class="max-w-6xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-neutral-900 text-center mb-14">프로젝트</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <div class="project-card">
+        <div class="h-40 rounded-t-3xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center">
+          <span class="text-white/90 text-sm font-medium">프로젝트 이미지</span>
+        </div>
+        <div class="p-7">
+          <h3 class="text-xl font-semibold text-neutral-900 mb-2">프로젝트 이름 1</h3>
+          <p class="text-neutral-500 text-sm mb-4">프로젝트에 대한 간단한 설명을 이곳에 작성하세요.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="tag">ASP</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="text-blue-600 text-sm font-medium hover:text-blue-500">자세히 보기 →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="h-40 rounded-t-3xl bg-gradient-to-br from-sky-500 to-blue-700 flex items-center justify-center">
+          <span class="text-white/90 text-sm font-medium">프로젝트 이미지</span>
+        </div>
+        <div class="p-7">
+          <h3 class="text-xl font-semibold text-neutral-900 mb-2">프로젝트 이름 2</h3>
+          <p class="text-neutral-500 text-sm mb-4">프로젝트에 대한 간단한 설명을 이곳에 작성하세요.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="tag">PHP</span>
+            <span class="tag">.NET</span>
+          </div>
+          <a href="#" class="text-blue-600 text-sm font-medium hover:text-blue-500">자세히 보기 →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="h-40 rounded-t-3xl bg-gradient-to-br from-indigo-500 to-blue-700 flex items-center justify-center">
+          <span class="text-white/90 text-sm font-medium">프로젝트 이미지</span>
+        </div>
+        <div class="p-7">
+          <h3 class="text-xl font-semibold text-neutral-900 mb-2">프로젝트 이름 3</h3>
+          <p class="text-neutral-500 text-sm mb-4">프로젝트에 대한 간단한 설명을 이곳에 작성하세요.</p>
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="tag">JSP</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a href="#" class="text-blue-600 text-sm font-medium hover:text-blue-500">자세히 보기 →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-28 px-6 bg-neutral-50">
+  <div class="max-w-2xl mx-auto text-center fade-in contact-card px-8 py-14 sm:px-16 rounded-[2.5rem]">
+    <h2 class="text-3xl font-bold text-neutral-900 mb-6">연락처</h2>
+    <p class="text-neutral-500 mb-12">궁금한 점이 있으시면 언제든 이메일로 연락 주세요.</p>
+    <a href="mailto:minidragon1976@gmail.com" class="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-500 text-white font-semibold px-12 py-5 rounded-full transition-colors soft-shadow-blue">
+      minidragon1976@gmail.com
+    </a>
+  </div>
+</section>
+
+<footer class="py-8 px-6 border-t border-neutral-200 text-center text-neutral-400 text-sm bg-white">
+  &copy; 2026 작은용. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
